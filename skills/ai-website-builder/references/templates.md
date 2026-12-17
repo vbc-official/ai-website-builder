@@ -1,4 +1,4 @@
-# AI Website Builder — Templates & Worked Example
+# AI Website Builder - Templates & Worked Example
 
 ## 1. Template Khung Wireframe Landing Page Chuyển Đổi Cao
 
@@ -21,13 +21,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>[TÊN_THƯƠNG_HIỆU] — [GIÁ_TRỊ_CỐT_LÕI_55_KÝ_TỰ]</title>
+  <title>[TÊN_THƯƠNG_HIỆU] - [GIÁ_TRỊ_CỐT_LÕI_55_KÝ_TỰ]</title>
   <meta name="description" content="[MÔ_TẢ_NGẮN_150_KÝ_TỰ_CÓ_TỪ_KHÓA_CHÍNH_VÀ_CTA]" />
   <link rel="canonical" href="https://[DOMAIN_CUA_BAN]/" />
 
   <!-- OpenGraph / Zalo / Facebook Share -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="[TÊN_THƯƠNG_HIỆU] — [TIÊU_ĐỀ_CHIA_SẺ]" />
+  <meta property="og:title" content="[TÊN_THƯƠNG_HIỆU] - [TIÊU_ĐỀ_CHIA_SẺ]" />
   <meta property="og:description" content="[MÔ_TẢ_CHIA_SẺ_NGẮN_GỌN]" />
   <meta property="og:image" content="https://[DOMAIN_CUA_BAN]/og-cover.webp" />
   <meta property="og:locale" content="vi_VN" />
@@ -41,14 +41,14 @@
 **Yêu cầu đầu vào:** Chủ doanh nghiệp cần landing page nhận thiết kế & thi công nội thất căn hộ trọn gói tại TP.HCM, muốn khách để lại SĐT hoặc nhắn Zalo nhận báo giá.
 
 ### Bản Thiết Kế Khung Nội Dung & Code Mẫu
-- **H1 (Hero):** *"Nội thất căn hộ chuẩn thiết kế — Bàn giao đúng hẹn 25 ngày"*
+- **H1 (Hero):** *"Nội thất căn hộ chuẩn thiết kế - Bàn giao đúng hẹn 25 ngày"*
 - **Subheadline:** *"Xưởng sản xuất trực tiếp tại Bình Chánh, không qua trung gian, bảo hành gỗ công nghiệp An Cường 5 năm."*
 - **CTA chính:** *"Nhận báo giá qua Zalo"* | **CTA phụ:** *"Xem 20+ công trình thực tế"*
 - **Social Proof:** `350+ căn hộ đã bàn giao` • `4.9/5 đánh giá từ cư dân Vinhomes, Masteri`
 - **Pricing (3 Gói tham khảo):**
-  - *Căn hộ 1PN (Từ 65 triệu)* — Tủ bếp, giường, tủ áo, bàn ăn.
-  - *Căn hộ 2PN — Phổ biến (Từ 98 triệu)* — Trọn gói 2 phòng ngủ + phòng khách + miễn phí 3D.
-  - *Căn hộ 3PN / Penthouse (Báo giá riêng)* — Đo đạc tận nơi, vật liệu tùy chọn.
+  - *Căn hộ 1PN (Từ 65 triệu)* - Tủ bếp, giường, tủ áo, bàn ăn.
+  - *Căn hộ 2PN - Phổ biến (Từ 98 triệu)* - Trọn gói 2 phòng ngủ + phòng khách + miễn phí 3D.
+  - *Căn hộ 3PN / Penthouse (Báo giá riêng)* - Đo đạc tận nơi, vật liệu tùy chọn.
 
 ```html
 <!-- Khối Hero & Trust Signals Việt Nam (Tailwind CSS) -->
@@ -59,7 +59,7 @@
         Xưởng sản xuất trực tiếp • Bảo hành 5 năm
       </span>
       <h1 class="text-3xl md:text-5xl font-bold text-slate-900 leading-tight mb-4">
-        Nội thất căn hộ chuẩn thiết kế — Bàn giao đúng 25 ngày
+        Nội thất căn hộ chuẩn thiết kế - Bàn giao đúng 25 ngày
       </h1>
       <p class="text-slate-600 text-base md:text-lg mb-6">
         Thi công trọn gói bằng gỗ An Cường chính hãng, cam kết không phát sinh chi phí ngoài hợp đồng.

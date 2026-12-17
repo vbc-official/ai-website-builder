@@ -54,16 +54,16 @@ Nếu người dùng chưa cung cấp đủ chi tiết, hỏi ngắn gọn tối
 2. **Dựng Wireframe Landing Page Tối ưu Chuyển đổi (6 Khối Cốt Lõi)**
    - **Hero Section:** Headline đánh trúng lợi ích (≤ 10 từ), Subheadline giải thích cách làm, 1 Primary CTA + 1 Secondary CTA, hình ảnh/mockup minh họa rõ ràng.
    - **Social Proof:** Logo đối tác, số lượng khách hàng đã phục vụ hoặc đánh giá sao thực tế.
-   - **Value Propositions (3–4 cột):** Lợi ích cốt lõi gắn với kết quả đo lường được (không chỉ liệt kê tính năng khô khan).
-   - **Pricing / Gói dịch vụ:** So sánh trực quan 2–3 gói, làm nổi bật gói *Phổ biến nhất (Recommended)*.
-   - **FAQ (Accordion):** 4–6 câu hỏi xử lý rào cản mua hàng (bảo hành, thời gian giao, chi phí ẩn).
+   - **Value Propositions (3-4 cột):** Lợi ích cốt lõi gắn với kết quả đo lường được (không chỉ liệt kê tính năng khô khan).
+   - **Pricing / Gói dịch vụ:** So sánh trực quan 2-3 gói, làm nổi bật gói *Phổ biến nhất (Recommended)*.
+   - **FAQ (Accordion):** 4-6 câu hỏi xử lý rào cản mua hàng (bảo hành, thời gian giao, chi phí ẩn).
    - **Footer & Sticky Conversion Bar:** Địa chỉ, Hotline, Zalo, Email, Mã số thuế (MST) doanh nghiệp, chính sách bảo mật.
 3. **Cài đặt Responsive Mobile-First & Core Web Vitals**
    - Thiết kế ưu tiên màn hình dọc `375px` trước (`grid-cols-1 md:grid-cols-3`), nút bấm cảm ứng tối thiểu `44x44px`.
    - Ngăn **CLS (Cumulative Layout Shift):** Luôn khai báo `width`/`height` hoặc `aspect-ratio` cho ảnh; dùng `font-display: swap`.
    - Tối ưu **LCP (Largest Contentful Paint):** Không lazy-load ảnh Hero (`loading="eager"`), ưu tiên ảnh WebP nhẹ.
 4. **Chuẩn hóa SEO Meta, OpenGraph & Trust Signals Việt Nam**
-   - Đầy đủ `<title>` (50–60 ký tự), `<meta name="description">` (140–160 ký tự), `og:title`, `og:description`, `og:image`, `canonical`.
+   - Đầy đủ `<title>` (50-60 ký tự), `<meta name="description">` (140-160 ký tự), `og:title`, `og:description`, `og:image`, `canonical`.
    - Tích hợp nút nổi **Zalo + Gọi Hotline** ở góc dưới màn hình mobile và hiển thị **MST / Giấy phép ĐKKD** ở Footer để tăng độ tin cậy với khách Việt.
 5. **Xuất Code Sạch & Hướng dẫn Triển khai**
    - Trả về mã nguồn hoàn chỉnh có cấu trúc semantic HTML5 (`<header>`, `<main>`, `<section>`, `<footer>`), không lỗi console và hướng dẫn mở/deploy nhanh.
@@ -72,7 +72,7 @@ Nếu người dùng chưa cung cấp đủ chi tiết, hỏi ngắn gọn tối
 
 | Nhóm kiểm tra | Yêu cầu cụ thể | Lý do |
 | :--- | :--- | :--- |
-| **Chuyển đổi VN** | Nút **Zalo**, **Hotline**, Form 2–3 trường (Tên + SĐT) | Khách Việt ưu tiên chat/gọi trực tiếp hơn điền form dài |
+| **Chuyển đổi VN** | Nút **Zalo**, **Hotline**, Form 2-3 trường (Tên + SĐT) | Khách Việt ưu tiên chat/gọi trực tiếp hơn điền form dài |
 | **Pháp lý & Tin cậy** | Tên công ty/hộ KD, **MST**, địa chỉ thực tế ở Footer | Tăng độ tin cậy khi chạy quảng cáo Google/Facebook |
 | **Core Web Vitals** | Hero `loading="eager"`, ảnh dưới `loading="lazy"`, rõ `width`/`height` | Tránh giật layout (CLS < 0.1) và tăng tốc độ hiển thị (LCP < 2.5s) |
 | **Mobile-First** | Touch target ≥ `44x44px`, font body ≥ `16px`, không tràn ngang | Trên 75% traffic Việt Nam đến từ thiết bị di động |
