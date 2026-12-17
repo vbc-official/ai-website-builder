@@ -22,6 +22,8 @@ metadata:
 
 # AI Website Builder
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Chuyển đổi mô tả sản phẩm/dịch vụ của chủ doanh nghiệp thành **kiến trúc website hoàn chỉnh**, wireframe tối ưu chuyển đổi, mã nguồn HTML/CSS/Tailwind responsive mobile-first, tối ưu SEO/OpenGraph, Core Web Vitals và tích hợp đầy đủ tín hiệu uy tín doanh nghiệp Việt Nam.
 
 ## Khi nào kích hoạt (When to Use)

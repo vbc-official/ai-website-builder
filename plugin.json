@@ -1,6 +1,6 @@
 {
   "name": "ai-website-builder",
-  "displayName": "AI Website Builder - Tạo website từ mô tả về sản phẩm và bố cục",
+  "displayName": "AI Website Builder - Build websites from product and layout descriptions | Tạo website từ mô tả về sản phẩm và bố cục",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-website-builder",
   "homepage": "https://github.com/vbc-official/ai-website-builder",
-  "description": "Tạo website từ mô tả về sản phẩm và bố cục. Dành cho Chủ doanh nghiệp.",
+  "description": "Build websites from product and layout descriptions. Tạo website từ mô tả về sản phẩm và bố cục. Target: Business Owners / Chủ doanh nghiệp.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Yêu cầu tạo mới website doanh nghiệp, landing page bán hàng, trang giới thiệu sản phẩm/dịch vụ từ mô tả ý tưởng hoặc bố cục mong muốn",
