@@ -1,7 +1,7 @@
 ---
 name: ai-website-builder
 description: >-
-  Use when applying AI Website Builder: Designs and scaffolds conversion-focused business websites and landing pages from
+  Use when you need to build websites from product and layout descriptions | Kích hoạt khi cần tạo website từ mô tả về sản phẩm và bố cục.
 ---
 
 # AI Website Builder

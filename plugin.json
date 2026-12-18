@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-website-builder",
   "homepage": "https://github.com/vbc-official",
-  "description": "Build websites from product and layout descriptions. Tạo website từ mô tả về sản phẩm và bố cục. Target: Business Owners / Chủ doanh nghiệp.",
+  "description": "Build websites from product and layout descriptions | Tạo website từ mô tả về sản phẩm và bố cục",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Yêu cầu tạo mới website doanh nghiệp, landing page bán hàng, trang giới thiệu sản phẩm/dịch vụ từ mô tả ý tưởng hoặc bố cục mong muốn",

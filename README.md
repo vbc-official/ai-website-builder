@@ -51,6 +51,14 @@ Copy `skills/ai-website-builder/` into `~/.gemini/config/skills/`, `~/.claude/sk
 - *"Cần wireframe tối ưu chuyển đổi (Hero, Social Proof, Value Props, Pricing, FAQ, CTA) trước khi lập trình"*
 - *"Muốn mã nguồn HTML/Tailwind CSS sạch, responsive mobile-first, sẵn sàng chạy thử hoặc tích hợp vào dự án"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Build websites from product and layout descriptions
+- **Target Audience:** Business Owners
+- **Operating Manual:** See [skills/ai-website-builder/SKILL.md](./skills/ai-website-builder/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-website-builder to build websites from product and layout descriptions."*
+
 ---
 
 ## License / Giấy phép
