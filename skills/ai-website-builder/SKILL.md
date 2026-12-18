@@ -1,23 +1,7 @@
 ---
 name: ai-website-builder
 description: >-
-  Designs and scaffolds conversion-focused business websites and landing pages from
-  product descriptions and layout requirements, including information architecture,
-  wireframes, responsive HTML/Tailwind CSS, Core Web Vitals, and SEO/OpenGraph tags.
-  Activate when the user asks to build a website, landing page, company profile, or
-  product showcase ("tạo website", "thiết kế landing page", "làm web bán hàng").
-metadata:
-  code: AI-01
-  title: "AI Website Builder"
-  group: "Tiềm năng"
-  priority: 2
-  target_users: "Chủ doanh nghiệp"
-  menu_categories:
-    - "Trending"
-    - "Popular"
-    - "Development"
-    - "Business"
-  version: "1.0.0"
+  Use when applying AI Website Builder: Designs and scaffolds conversion-focused business websites and landing pages from
 ---
 
 # AI Website Builder
